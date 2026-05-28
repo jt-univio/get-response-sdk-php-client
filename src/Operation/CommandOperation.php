@@ -48,11 +48,11 @@ abstract class CommandOperation implements Operation
     
     
     /**
-     * @param UrlQuery $urlQuery
+     * @param UrlQuery|null $urlQuery
      * @param array $extra
      * @return string
      */
-    protected function buildUrlQuery(UrlQuery $urlQuery = null, array $extra = [])
+    protected function buildUrlQuery(?UrlQuery $urlQuery = null, array $extra = [])
     {
         $params = [];
         if (null !== $urlQuery) {
